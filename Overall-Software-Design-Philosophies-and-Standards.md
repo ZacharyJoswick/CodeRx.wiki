@@ -3,20 +3,21 @@
 This page will serve as the main point where the design standards for EDS will be documented. Included will be standards, conventions, and philosophies, that will be followed in this project. 
 
 ## Standards
+In this section are the standards we will follow when developing the code of this project
 
-## Procedures
+### Git Procedures
+
+### Code Standards
 
 
-## Philosophies
+## Methodologies and Architecture
 
 ### 12 Factor Application Design
 12-factor application design is a methodology for creating applications that work as services instead of single-use applications. It defines 12 standards that work to create applications which work well in web application systems, particularly those that utilize the microservice framework (See below). To be brief in this document, you can read up on the 12-factor methodology on [thier official website:]( https://12factor.net/)
 
+### System Design Patterns
 
-## Architecture
-
-### System Design
-When designing a web application, there are 2 main schools of thought. 
+When designing a web application, there are 2 main schools of thought as to the design pattern. 
 
 #### Monolithic 
 Firstly is the traditional monolithic application framework. Monolithic applications are the traditional method of creating an application. It works by combining all components of a system into one singular application. This design works well for small systems with a small number of core developers, and scalability is dependent on creating multiple instances of the application behind a load balancer system. For normal applications, this is a perfectly acceptable and widely used way of creating an application. However, it suffers when considering scalability and compartmentalization. This problem is especially prevalent when working with a team of developers, as any changes require that the entire application must be updated.
