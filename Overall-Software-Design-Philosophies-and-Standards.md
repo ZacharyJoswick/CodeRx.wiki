@@ -24,3 +24,8 @@ Firstly is the traditional monolithic application framework. Monolithic applicat
 
 #### Microservice
 In contrast, the microservice framework breaks down the monolithic application into a series of small, single-purpose service that all work together. This design works well for large applications and applications where developers are distributed geographically or cannot otherwise work in tight-knit groups. In this case, individual components can be developed in relative isolation and combined together in the end. This pattern does introduce some complexity, specifically in regards to a lack of communication and a stateless design. However, in the case of large distributed web applications, this design pattern's advantages far outweigh the disadvantages.
+
+For those that wish to read more on the subject, here are some links discussing the 2 frameworks
+* [Monolith vs microservices: which architecture is right for your team?](https://medium.freecodecamp.org/monolith-vs-microservices-which-architecture-is-right-for-your-team-bb840319d531)
+* [Monolithic vs. Microservices Architecture](https://articles.microservices.com/monolithic-vs-microservices-architecture-5c4848858f59)
+* [Microservices vs Monolithic Architecture](https://www.mulesoft.com/resources/api/microservices-vs-monolithic)
