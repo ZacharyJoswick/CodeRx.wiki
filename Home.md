@@ -1,6 +1,6 @@
-# Welcome to the enterprise_developer_simulator wiki
+# Welcome to the CodeRx wiki
 
-This page will serve as the index to the rest of the pages
+CodeRx is a learning platform for developers of all levels. The goal of 
 
-[Standards and Procedures](https://github.com/ZacharyJoswick/enterprise_developer_simulator/wiki/Overall-Software-Design-Philosophies-and-Standards)
+[Standards and Procedures](https://github.com/ZacharyJoswick/CodeRx/wiki/Overall-Software-Design-Philosophies-and-Standards)
 

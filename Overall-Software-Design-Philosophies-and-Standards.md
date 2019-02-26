@@ -1,14 +1,10 @@
 # Overall System Design
 
-This page will serve as the main point where the design standards for EDS will be documented. Included will be standards, conventions, and philosophies, that will be followed in this project. 
-
-## Standards
-In this section are the standards we will follow when developing the code of this project
+This page will serve as the main point where the design standards for CodeRx will be documented. Included are procedures, Methodologies, and architectural design decisions.
 
 ### Git Procedures
-
-### Code Standards
-
+This project will follow the model described *[here.](https://nvie.com/posts/a-successful-git-branching-model/)
+It is recommended that every contributor review this document and fully understand the system before committing any code.
 
 ## Methodologies and Architecture
 
