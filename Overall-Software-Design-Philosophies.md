@@ -1,4 +1,4 @@
-# Overall System Design
+# Overall System Design Philosophies
 
 This page will serve as the main point where the design standards for CodeRx will be documented. Included are procedures, Methodologies, and architectural design decisions.
 
