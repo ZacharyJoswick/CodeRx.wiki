@@ -15,7 +15,7 @@ It is the responsibility of the individual team member to communicate with the p
 
 
 ## How will we will track progress (and follow-up) on completion of tasks
-Task tracking will be handled through Github Projects. Github Projects will allow us to work in a shared space and will allow all team members to get an understanding of the overall scope and status of the project at any time. 
+Task tracking will be handled through Trello. Trello will allow us to work in a shared space and will allow all team members to get an understanding of the overall scope and status of the project at any time. 
 
 Additionally, github issues will be used to track bugs found in the code. These issues will be assigned to the team member who has the necessary knowledge of the flawed component, as well as the time necessary to fix the particular bug. 
 
