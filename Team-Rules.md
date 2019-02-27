@@ -17,6 +17,8 @@ It is the responsibility of the individual team member to communicate with the p
 ## How will we will track progress (and follow-up) on completion of tasks
 Task tracking will be handled through Trello. Trello will allow us to work in a shared space and will allow all team members to get an understanding of the overall scope and status of the project at any time. 
 
+Additionally, github issues will be used to track bugs found in the code. These issues will be assigned to the team member who has the necessary knowledge of the flawed component, as well as the time necessary to fix the particular bug. 
+
 
 ## How will communicate difficulties with a task assigned to us
 Team members are expected to communicate any difficulties that come up concerning personal problems or workload issues to the project manager. Technical challenges should be communicated to other team members who may be able to assist with the particular problem. It is the responsibility of the team members to reach out to others for help, but it is also the responsibility of the project manager to ask for status updates periodically and as needed to ensure the success of the project. Additionally, if any team member suspects that another team member is having an issue, they should ask and attempt to help their teammate whenever possible. Ultimately, the success of the project does not fall on one single individual, and instead all team members should strive to create a successful project and do anything required to accomplish that goal.
